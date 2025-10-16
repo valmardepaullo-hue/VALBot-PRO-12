@@ -1,0 +1,96 @@
+# VALBot PRO v12.0 - Git Ignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+log/
+
+# Data files (keep structure but ignore content)
+data/*.json
+data/*.csv
+data/*.pkl
+!data/__init__.py
+
+# Dashboard data
+dashboard/data.json
+dashboard/league_stats.json
+
+# Test files
+test_*.py
+*_test.py
+tests/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# API Keys (security)
+.env
+*.key
+config/secrets.py
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# State files (keep only latest)
+data/state_*.json
+!data/state_latest.json
+
+# Model files (large)
+*.pkl
+*.model
+*.h5
+
+# Cache
+.cache/
+.pytest_cache/

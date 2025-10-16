@@ -1,0 +1,16 @@
+# Configuração do Replit
+entrypoint = "main.py"
+modules = ["python-3.10"]
+
+[nix]
+channel = "stable-23_05"
+
+[deployment]
+run = ["python", "main.py"]
+
+[[ports]]
+localPort = 8080
+externalPort = 80
+
+[env]
+PYTHONPATH = "$PYTHONPATH:$REPL_HOME"
